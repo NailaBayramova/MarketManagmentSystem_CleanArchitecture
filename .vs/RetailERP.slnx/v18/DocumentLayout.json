@@ -3,13 +3,13 @@
   "WorkspaceRootPath": "C:\\Users\\pc\\source\\repos\\RetailERP\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E47CCC77-93A8-43F7-ADA4-418012251FDB}|..\\RetailERPAplication\\aplication\\Aplication.csproj|c:\\users\\pc\\source\\repos\\retailerpaplication\\aplication\\common\\behavior\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E47CCC77-93A8-43F7-ADA4-418012251FDB}|..\\RetailERPAplication\\aplication\\Aplication.csproj|c:\\users\\pc\\source\\repos\\retailerpaplication\\aplication\\common\\specification\\specificationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E47CCC77-93A8-43F7-ADA4-418012251FDB}|..\\RetailERPAplication\\aplication\\Aplication.csproj|c:\\users\\pc\\source\\repos\\retailerpaplication\\aplication\\common\\specification\\ispecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E47CCC77-93A8-43F7-ADA4-418012251FDB}|..\\RetailERPAplication\\aplication\\Aplication.csproj|c:\\users\\pc\\source\\repos\\retailerpaplication\\aplication\\common\\behavior\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E47CCC77-93A8-43F7-ADA4-418012251FDB}|..\\RetailERPAplication\\aplication\\Aplication.csproj|c:\\users\\pc\\source\\repos\\retailerpaplication\\aplication\\common\\results\\resultt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -57,11 +57,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "SpecificationResult.cs",
               "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\RetailERPAplication\\aplication\\Common\\Specification\\SpecificationResult.cs",
               "RelativeDocumentMoniker": "..\\RetailERPAplication\\aplication\\Common\\Specification\\SpecificationResult.cs",
@@ -75,7 +75,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ISpecification.cs",
               "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\RetailERPAplication\\aplication\\Common\\Specification\\ISpecification.cs",
               "RelativeDocumentMoniker": "..\\RetailERPAplication\\aplication\\Common\\Specification\\ISpecification.cs",
@@ -114,15 +114,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "ValidationBehavior.cs",
               "DocumentMoniker": "C:\\Users\\pc\\source\\repos\\RetailERPAplication\\aplication\\Common\\Behavior\\ValidationBehavior.cs",
               "RelativeDocumentMoniker": "..\\RetailERPAplication\\aplication\\Common\\Behavior\\ValidationBehavior.cs",
               "ToolTip": "C:\\Users\\pc\\source\\repos\\RetailERPAplication\\aplication\\Common\\Behavior\\ValidationBehavior.cs",
               "RelativeToolTip": "..\\RetailERPAplication\\aplication\\Common\\Behavior\\ValidationBehavior.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-25T13:16:54.707Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
